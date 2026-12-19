@@ -1,0 +1,11 @@
+# Google Colab already has most of these; see the README for the versions used in the experiments.
+numpy
+pandas
+scipy
+statsmodels
+pillow
+matplotlib
+torch
+torchvision
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
+pillow-heif    # only needed if the raw images are HEIC
